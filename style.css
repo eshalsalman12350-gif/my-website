@@ -1,0 +1,192 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background-color: #fdf7f0;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.btn-gold {
+  background-color: #d4af37;
+  color: #fff;
+  border: 1px solid #d4af37;
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  background-color: #b5922e;
+  color: #fff;
+}
+
+.btn-outline-gold {
+  background-color: transparent;
+  color: #d4af37;
+  border: 1px solid #d4af37;
+  transition: 0.3s;
+}
+
+.btn-outline-gold:hover {
+  background-color: #d4af37;
+  color: #fff;
+}
+
+
+.navbar .nav-link {
+  color: #fff;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #d4af37;
+}
+
+.hero {
+  position: relative;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(75, 56, 50, 0.5);
+  z-index: 1;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #4B3832;
+  text-align: center;
+}
+
+section {
+  padding: 4rem 0;
+}
+
+.bg-light {
+  background-color: #f9f6f2 !important;
+}
+
+.menu-card {
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.menu-card .card-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #4B3832;
+}
+
+.menu-card .price {
+  font-weight: bold;
+  color: #d4af37;
+  font-size: 1.1rem;
+}
+
+.testimonial {
+  background-color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonial:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form input, form textarea {
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+form input:focus, form textarea:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 5px rgba(212,175,55,0.5);
+  outline: none;
+}
+
+form button {
+  border-radius: 4px;
+}
+
+footer {
+  background-color: #4B3832;
+  color: #fff;
+  padding: 2rem 0;
+}
+
+footer a {
+  color: #d4af37;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+
+@media (max-width: 992px) {
+  .hero {
+    height: 70vh;
+    padding: 0 2rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    height: 60vh;
+    padding: 0 1rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .btn-gold, .btn-outline-gold {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+}
